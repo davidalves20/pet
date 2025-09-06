@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adote um Amigo - Site de Adoção de pets</title>
+    <link rel="stylesheet" href="style.css">
+    <!--favicon-->
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/pages/apple-touch-icon.png">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="/pages/favicon-32x32.png">
+
+    <link rel="icon" type="image/png" sizes="16x16" href="/pages/favicon-16x16.png">
+
+    <link rel="manifest" href="/pages/site.webmanifest">
+
+    
+</head>
+<body>
+    <header>
+        <h1>Adote um Amigo</h1>
+        <p>Encontre seu companheiro perfeito!</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#adotar">Companheiros para Adoção</a></li>
+            <li><a href="#sobre">Sobre Nós</a></li>
+            <li><a href="#processo">Processo de Adoção</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+    
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Dê um lar a um animal que precisa</h2>
+            <p>Centenas de animais esperam por uma segunda chance. Você pode mudar a vida de um deles!</p>
+            <a href="#adotar" class="btn">Ver Animais Disponíveis</a>
+        </div>
+    </section>
+    
+    <section id="adotar" class="container">
+        <h2 class="section-title">Animais para Adoção</h2>
+
+        <div class="pesquisa">
+            <input type="search" name="pesquisa" id="pes" placeholder="pesquise seu animal">
+            <input type="button" value="pesquisar" id="bt">
+        </div>
+
+        <div class="dogs-grid">
+            <!-- Cão 1 -->
+            <div class="dog-card">
+                <img src="../img/pretia.jpg" alt="Pretia" class="dog-img">
+                <div class="dog-info">
+                    <h3 class="dog-name">Pretia</h3>
+                    <p class="dog-details">Fêmea,4 anos, Porte médio</p>
+                    <p>pretia é um pé duro muito brincalhona que adora crianças. Foi resgatado das ruas e está pronto para uma família amorosa.</p>
+                    <a href="#adotar-thor" class="btn" style="display: block; text-align: center; margin-top: 15px;">Quero Adotar</a>
+                </div>
+            </div>
+            
+            <!-- Cão 2 -->
+            <div class="dog-card">
+                <img src="../img/duque.jpg" alt="Mel" class="dog-img">
+                <div class="dog-info">
+                    <h3 class="dog-name">Duque</h3>
+                    <p class="dog-details">Duque, 5 anos, Porte grande</p>
+                    <p>Duque é uma vira-lata carinhoso que se dá bem com outros animais. Ideal para apartamentos.</p>
+                    <a href="#adotar-mel" class="btn" style="display: block; text-align: center; margin-top: 15px;">Quero Adotar</a>
+                </div>
+            </div>
+            
+            <!-- Cão 3 -->
+            <div class="dog-card">
+                <img src="../img/quadrado.jpg" alt="Rex" class="dog-img">
+                <div class="dog-info">
+                    <h3 class="dog-name">Quadrada</h3>
+                    <p class="dog-details">Femea, 1 ano, Porte grande</p>
+                    <p>Quadrada é uma Gata marginal e energética que precisa de espaço para correr. Ótima gata consoladora e companheirona.</p>
+                    <a href="#adotar-rex" class="btn" style="display: block; text-align: center; margin-top: 15px;">Quero Adotar</a>
+                </div>
+            </div>
+            
+            <!--adicionar cachorro-->
+            <div class="add">
+                <button type="button">imgd</button>
+            </div>
+
+        </div>
+    </section>
+    
+    <section id="processo" class="container">
+        <h2 class="section-title">Processo de Adoção</h2>
+        <div class="adoption-form">
+            <h3>Formulário de Interesse</h3>
+            <form id="form-adocao">
+                <div class="form-group">
+                    <label for="nome">Seu Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="cachorro">Animal de interesse:</label>
+                    <select id="cachorro" name="cachorro" required>
+                        <option value="">Selecione um animal</option>
+                        <option value="Pretia">Pretia </option>
+                        <option value="Duque">Duque</option>
+                        <option value="Quadrada">Quadrada</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensagem">Por que você quer adotar este pet?</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn">Enviar Formulário</button>
+            </form>
+        </div>
+    </section>
+    
+    <section id="sobre" class="container">
+        <h2 class="section-title">Sobre Nós</h2>
+        <p>Somos uma organização sem fins lucrativos dedicada a resgatar animais abandonados e encontrar lares amorosos para eles. Desde 2025, já ajudamos mais de 1,000 animais a encontrarem suas famílias definitivas.</p>
+        <p>Nossos animais são vacinados, castrados e avaliados comportamentalmente antes de serem disponibilizados para adoção.</p>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 Adote um Amigo - Todos os direitos reservados</p>
+        <p>Contato: contato@adoteumamigo.com.br | (11) 1234-5678</p>
+    </footer>
+    
+    <script>
+        // JavaScript simples para o formulário
+        document.getElementById('form-adocao').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Obrigado pelo seu interesse! Entraremos em contato em breve para continuar o processo de adoção.');
+            this.reset();
+        });
+        
+        // Smooth scrolling para os links do menu
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 20,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
